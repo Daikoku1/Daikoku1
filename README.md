@@ -13,12 +13,12 @@
 </br>
 
 ## 💻 Latest Blog Posts
+[2026/12/06 - 26.12.05 21.08K 0539](https://blog.naver.com/jjys9047/224506185200?fromRss=true&trackingCode=rss) <br>
 [2026/11/29 - 26.11.29 16K 0557](https://blog.naver.com/jjys9047/224497008516?fromRss=true&trackingCode=rss) <br>
 [2026/11/13 - 26.11.11 11.11K 0639](https://blog.naver.com/jjys9047/224476255499?fromRss=true&trackingCode=rss) <br>
 [2026/08/15 - 26.08.15 8.15K](https://blog.naver.com/jjys9047/224379421277?fromRss=true&trackingCode=rss) <br>
 [2026/08/14 - 26.08.14 8.15K](https://blog.naver.com/jjys9047/224378643430?fromRss=true&trackingCode=rss) <br>
 [2026/06/16 - 26.06.16 6.57K 0630](https://blog.naver.com/jjys9047/224318049829?fromRss=true&trackingCode=rss) <br>
-[2026/06/10 - 26.06.10 8.24K 0603](https://blog.naver.com/jjys9047/224312164636?fromRss=true&trackingCode=rss) <br>
 
 
 ### ⚡ Work Stats
